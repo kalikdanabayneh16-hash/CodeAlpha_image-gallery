@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery Project</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+
+<div class="filters">
+    <button class="active" onclick="filterImages('all', event)">All</button>
+    <button onclick="filterImages('nature', event)">Nature</button>
+    <button onclick="filterImages('animals', event)">Animals</button>
+    <button onclick="filterImages('tech', event)">Technology</button>
+</div>
+
+<div class="gallery">
+
+    <img src="https://picsum.photos/id/1015/600/400" class="nature" alt="Mountain Nature">
+    <img src="https://picsum.photos/id/1025/600/400" class="animals" alt="Cute Dog">
+    <img src="https://picsum.photos/id/180/600/400" class="tech" alt="Tech Setup">
+    <img src="https://picsum.photos/id/1043/600/400" class="nature" alt="Forest View">
+    <img src="https://picsum.photos/id/237/600/400" class="animals" alt="Black Dog">
+    <img src="https://picsum.photos/id/1/600/400" class="tech" alt="Computer Desk">
+
+</div>
+
+
+<div class="lightbox" id="lightbox">
+
+    <span class="close" onclick="closeLightbox()">×</span>
+
+    <button class="nav prev" onclick="changeImage(-1)">❮</button>
+
+    <div class="lightbox-content">
+        <img id="lightbox-img">
+        <p id="caption"></p>
+    </div>
+
+    <button class="nav next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
